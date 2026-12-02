@@ -56,20 +56,16 @@ capstone_project:
 
 
 <div class="ocs__grid ocs__grid--standard cols-2">
-    <div class="ocs__grid-cell ocs__grid-cell--header">OncologySesh · Capstone</div>
+    <div class="ocs__grid-cell ocs__grid-cell--header">OncologySesh · Vision</div>
 
     <div class="ocs__grid-cell ocs__grid-cell--accent">
         <strong>Connecting cancer science with patient understanding</strong>
         <p>This capstone proposes an approachable way for patients and families to explore precision oncology. Through plain-language explanations and interactive learning tools, the project aims to introduce cancer biology, biomarkers, liquid biopsies, and the role of personalized treatment.</p>
         <p><strong>Experience:</strong> explore → learn → interact → reflect → prepare questions</p>
-    </div>
-
-    <div class="ocs__grid-cell">
-        <img src="{{ '/images/capstone/oncologysesh-logo.png' | relative_url }}" alt="Student capstone exploring OncologySesh-inspired cancer education" loading="lazy" style="max-width: 220px; width: 100%; height: auto; display: block; margin: 0 auto;">
-        <p><strong>Project focus:</strong> accessible cancer education, biomarker explanations, liquid biopsy concepts, interactive activities, reading-level options, and resources for preparing questions for a care team.</p>
+        <p>Ultimately, we aim to provide code for the OncologySesh company. We do not aim to compete with them in any way. Through creating this website, we seek educational opportunities rather than profit or a spot on the market. Because of this, we actively seek out and encourage forms of mentoring from those behind OncologySesh and and others willing to give feedback. </p>
+        <p><strong>*Everything we produce is openly accessible on GitHub under an MIT license as part of our Open Coding Society offerings.</strong>
     </div>
 </div>
-
 
 <br>
 
@@ -98,17 +94,19 @@ According to the [official Sesh website](https://www.oncologysesh.com/), the org
 
 <div class="ocs__grid ocs__grid--standard cols-2">
     <div class="ocs__grid-cell ocs__grid-cell--header">Sesh leadership · separate from our student team</div>
-    <div class="ocs__grid-cell">
+
+    <div class="ocs__grid-cell ocs__grid-cell--accent">
         <strong>Andrew Sinkoe</strong>
         <p>Co-founder and CEO</p>
-    </div>
-    <div class="ocs__grid-cell">
         <strong>Matt Creager</strong>
         <p>Co-founder, Collaborations</p>
-    </div>
-    <div class="ocs__grid-cell">
         <strong>Adam Lowe</strong>
         <p>Business Development Advisor</p>
+    </div>
+
+    <div class="ocs__grid-cell">
+        <img src="{{ '/images/capstone/oncologysesh-logo.png' | relative_url }}" alt="Student capstone exploring OncologySesh-inspired cancer education" loading="lazy" style="max-width: 220px; width: 100%; height: auto; display: block; margin: 0 auto;">
+        <p><strong>Project focus:</strong> accessible cancer education, biomarker explanations, liquid biopsy concepts, interactive activities, reading-level options, and resources for preparing questions for a care team.</p>
     </div>
 </div>
 
